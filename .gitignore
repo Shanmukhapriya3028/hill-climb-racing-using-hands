@@ -1,0 +1,21 @@
+# Python virtual environments
+venv/
+env/
+mediapipe-env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated video files
+*.avi
+*.mp4
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
